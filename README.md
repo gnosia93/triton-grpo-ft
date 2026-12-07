@@ -4,4 +4,4 @@
 
 
 
-* eks 에서 샌드박스 구현하는 3가지 방식
+* [eks 샌드박스 아키텍처](https://github.com/gnosia93/triton-grpo-sandbox/blob/main/eks-sandbox-arch.md)
