@@ -1,4 +1,4 @@
-# triton-grpo-sandbox
+# triton-grpo-ft
 
 ![](https://github.com/gnosia93/triton-grpo-training/blob/main/images/ppo-grpo-arch.jpg)
 
