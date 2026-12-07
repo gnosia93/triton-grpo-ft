@@ -1,3 +1,10 @@
+"""
+### 실행 방법
+터미널에서 아래 명령어를 실행하면 `data/train.jsonl`(90개)과 `data/eval.jsonl`(10개) 파일이 즉시 생성됩니다.
+python build_dataset.py
+
+"""
+
 import glob
 import json
 import os
@@ -221,19 +228,4 @@ if __name__ == "__main__":
     split_idx = int(len(all_data) * 0.9)
     save_jsonl(all_data[:split_idx], "data/train.jsonl")
     save_jsonl(all_data[split_idx:], "data/eval.jsonl")
-```
 
----
-
-### 실행 방법
-터미널에서 아래 명령어를 실행하면 `data/train.jsonl`(90개)과 `data/eval.jsonl`(10개) 파일이 즉시 생성됩니다.
-
-```bash
-python build_dataset.py
-```
-
-<FollowUp>
-이제 데이터셋 스크립트가 준비되었으니, 다음 단계로 어떤 코드를 작성해 드릴까요?
-* **AI가 짠 Triton 코드를 실제로 GPU에서 실행해 점수를 매기는 `reward.py` 코드**
-* **이 데이터셋과 `reward.py`를 연결해 실제 GRPO 학습을 돌리는 `train.py` 코드**
-</FollowUp>
